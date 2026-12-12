@@ -39,5 +39,3 @@ EEI6369-MP/
 ├── .github/workflows/devsecops.yml   # CI/CD pipeline (Maven, SonarQube, Docker, Trivy, AWS ECR)
 ├── apexbank-microservices/           # Spring Boot microservices source code
 └── README.md
-
-T.T
